@@ -1,0 +1,436 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #251819;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+nav .container .nav_text_1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav .container .nav_text_1 h1 {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+nav .container .nav_text_2 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+nav .container .nav_text_2 .links {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav .container .nav_text_2 i {
+    color: white;
+    font-size: 20px;
+}
+
+nav .nav_text_2 ul li {
+    cursor: pointer;
+    transition: all .3s ease;
+    position: relative;
+
+}
+
+
+nav .nav_text_2 ul li:hover {
+    color: wheat;
+}
+
+nav .nav_text_2 ul li::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0px;
+    width: 0px;
+    height: 2px;
+    background-color: white;
+    transition: all .3s ease;
+}
+
+nav .nav_text_2 ul li:hover::after {
+    width: 100%;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1000px;
+    margin-top: 100px;
+}
+
+.hero .container .hero_text h1 {
+    color: white;
+    width: 450px;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.hero .container .hero_text p {
+    color: #C2BDBD;
+    width: 300px;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+
+.hero .container .hero_text button {
+    padding: 15px 45px;
+    border-radius: 50px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #DC3845;
+    color: white;
+    transition: all .3s ease;
+}
+
+.hero .container .hero_text button:hover {
+    transform: translateY(-6px);
+}
+
+.hero .container .hero_text button:active {
+    transform: scaleX(1);
+}
+
+main .container h1 {
+    color: white;
+    width: 290px;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0px auto;
+    margin-top: 120px;
+}
+
+main .container .cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+}
+
+main .container .main_cards .main_card {
+    width: 155px;
+    text-align: center;
+    margin-top: 100px;
+    border-radius: 20px;
+    background-color: #2F2223;
+    padding: 0px 5px;
+    transition: all .3s ease;
+}
+
+main .container .main_cards .main_card:hover {
+    transform: translateY(-5px);
+}
+
+main .container .main_cards .main_card h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+main .container .main_cards .main_card p {
+    color: #C2BDBD;
+    font-size: 14px;
+    font-weight: 400;
+    width: 142px;
+    text-align: center;
+}
+
+
+
+main .container .section_text h3 {
+    width: 235px;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+main .container .section_text p {
+    width: 372px;
+    color: #C2BDBD;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+main .container .section_text button {
+    padding: 15px 40px;
+    border-radius: 50px;
+    border: none;
+    margin-top: 50px;
+    background-color: #DC3845;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+main .container .section_text button:hover {
+    transform: translateY(-6px);
+}
+
+main .section_1 .container .section_info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 900px;
+    margin: 0px auto;
+    margin-top: 60px;
+}
+
+main .section_2 .container .section_card_1 {
+    width: 250px;
+    background-color: #2F2223;
+    border-radius: 15px;
+    padding: 20px 10px;
+    position: relative;
+    overflow: hidden;
+    transition: all .3s ease;
+    margin-top: 100px;
+}
+
+main .section_2 .container .section_card_1:hover {
+    transform: translateY(-6px);
+    border: 1px solid white;
+}
+
+main .section_2 .container .section_card_1:active {
+    transform: skewY(1deg);
+}
+
+main .section_2 .container .cards_2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+main .section_2 .container .section_card_1:hover .section_2_icon {
+    top: 20px;
+    transform: translateY(-6px);
+}
+
+main .section_2 .container .section_card_1 img {
+    width: 100%;
+    object-fit: scale-down;
+}
+
+main .section_2 .container .section_card_1 h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+main .section_2 .container .section_card_1 h4 {
+    color: #C2BDBD;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+main .section_2 .container .section_card_1 .section_2_icon {
+    color: white;
+    position: absolute;
+    top: -50px;
+    right: 20px;
+    font-size: 20px;
+    padding: 2px;
+    border-radius: 50px;
+    transition: all .3s ease;
+}
+
+main .section_2 .container .section_card_1 .section_2_icon:hover {
+    transform: translateY(-6px);
+    color: red;
+}
+
+main .section_3 .container .section_3_cards {
+    border: 1px solid white;
+    width: 230px;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all .3s ease;
+}
+
+main .section_3 .container .section_3_cards:hover{
+    transform: translateY(-6px);
+}
+
+main .section_3 .container .section_3_cards:hover .section_3_icon{
+    margin-left: auto;
+}
+
+main .section_3 .container .section_3_cards img{
+    background-color: #DC3845;
+    border-radius: 100px;   
+}
+
+main .section_3 .container .section_3_cards h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-top: 40px;
+}
+
+main .section_3 .container .section_3_cards h3 {
+    color: #C2BDBD;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+main .section_3 .container .section_3_cards .section_3_icon {
+    color: white;
+    border: 1px solid #DC3845;
+    width: 36px;
+    height: 30px;
+    background-color: #DC3845;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 12px;
+    text-align: center;
+    margin-left: 300px;
+    transition: all .3s ease;
+}
+
+main .section_3 .container .section_3_cards .section_3_icon i{
+    margin-top: 5px;
+}
+
+main .section_3 .container .section_3_cards .section_3_icon:hover{
+    transform: translateY(-6px);
+}
+
+main .section_3 .container .section_3_cards_{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 100px;
+}
+
+
+
+
+
+
+main .section_3 .container ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+main .section_3 .container ul span{
+    color: #DC3845;
+}
+
+main .section_4 .container{
+    background-image: url(../imgs/section_4_img_1.png);
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+main .section_4 .container .section_4_info{
+    margin-left: 308px;
+}
+
+main .section_4 .container img{
+    margin-left: 100px;
+}
+
+main .section_4 .container h2{
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    width: 208px;
+    margin-bottom: 10px;
+}
+
+main .section_4 .container input{
+    width: 264px;
+    height: 55px;
+    border-radius: 64px;
+    border: none;
+    outline: none;
+    background-color: #251819;
+    margin-bottom: 10px;
+}
+
+main .section_4 .container .section_4_text .section_4_button{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 264px ;
+}
+
+main .section_4 .container button{
+    background-color: #DC3845;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 50px;
+}
+
+footer .container{
+    margin-top: 100px;
+}
+
+footer .container .footer_info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .container .footer_info ul{
+    list-style: none;
+    line-height: 35px;
+    color: #C2BDBD;
+}
